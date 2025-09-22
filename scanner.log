@@ -1,0 +1,12 @@
+2025-09-20 11:09:13,138 - PortScanner - INFO - Port Scanner initialized
+2025-09-20 11:09:13,138 - PortScanner - INFO - Scanner configured - http://localhost:5000/scan-results
+2025-09-20 11:09:13,138 - PortScanner - INFO - Starting continuous scanning every 300 seconds
+2025-09-20 11:09:13,138 - PortScanner - INFO - Starting port scan
+2025-09-20 11:09:14,335 - PortScanner - INFO - Scan completed - TCP: 0, UDP: 6
+2025-09-20 11:09:14,489 - PortScanner - INFO - Results sent successfully to http://localhost:5000/scan-results
+2025-09-20 11:09:14,490 - PortScanner - INFO - Sleeping for 300 seconds
+2025-09-20 11:14:14,576 - PortScanner - INFO - Starting port scan
+2025-09-20 11:14:15,756 - PortScanner - INFO - Scan completed - TCP: 0, UDP: 6
+2025-09-20 11:14:15,867 - PortScanner - INFO - Results sent successfully to http://localhost:5000/scan-results
+2025-09-20 11:14:15,867 - PortScanner - INFO - Sleeping for 300 seconds
+2025-09-20 11:15:22,012 - PortScanner - INFO - Scanner stopped by user

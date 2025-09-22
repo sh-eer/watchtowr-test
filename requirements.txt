@@ -1,0 +1,7 @@
+requests==2.31.0
+flask==2.3.3
+python-nmap==0.7.1
+psutil==5.9.5
+sqlalchemy==2.0.23
+python-dotenv==1.0.0
+gunicorn==21.2.0
